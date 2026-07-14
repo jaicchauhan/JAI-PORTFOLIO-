@@ -14,7 +14,7 @@ export default function Hero() {
       {/* big title */}
       <div className="hero-title">
         <h1>
-          <span className="line1">HI, I&rsquo;M ✳</span>
+          <span className="line1">HI, I&rsquo;M </span>
           <span className="line2">JAI CHAUHAN</span>
         </h1>
       </div>
