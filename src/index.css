@@ -1,0 +1,548 @@
+/* ============================================================
+   THEME — white base, arcade accents
+   ============================================================ */
+:root {
+  --bg: #ffffff;
+  --bg-soft: #faf8f4;
+  --ink: #121212;
+  --ink-soft: #555;
+  --accent: #ff5a2d; /* arcade orange */
+  --accent-dark: #e04318;
+  --outline: #d8d4cc;
+  --pixel-shadow: 6px 6px 0 var(--ink);
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-pixel: "Press Start 2P", monospace;
+  --font-body: "Inter", -apple-system, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  padding: 32px 48px 96px;
+  background: var(--bg-soft);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 5;
+}
+
+.logo-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-pixel);
+  font-size: 16px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  font-family: var(--font-pixel);
+  font-size: 9px;
+  letter-spacing: 1px;
+  padding: 8px 4px;
+  border-bottom: 2px solid transparent;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.hero-title {
+  margin-top: 40px;
+  text-align: center;
+  z-index: 4;
+  position: relative;
+}
+
+.hero-title h1 {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 800;
+  font-size: clamp(48px, 9vw, 118px);
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+}
+
+.hero-title .line1,
+.hero-title .line2 {
+  display: block;
+}
+
+/* side stat blocks, like "03 / WRITER AWARD WINNER" in the reference */
+.hero-stat {
+  position: absolute;
+  top: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 0;
+  border-top: 2px solid var(--ink);
+  border-bottom: 2px solid var(--ink);
+  min-width: 150px;
+  z-index: 4;
+}
+
+.hero-stat-left {
+  left: 48px;
+}
+
+.hero-stat-right {
+  right: 48px;
+  text-align: right;
+}
+
+.stat-number {
+  font-family: var(--font-display);
+  font-size: 42px;
+  font-weight: 600;
+}
+
+.stat-label {
+  font-family: var(--font-pixel);
+  font-size: 8px;
+  line-height: 1.8;
+  color: var(--ink-soft);
+  letter-spacing: 1px;
+}
+
+/* giant outlined word behind the portrait */
+.hero-ghost-word {
+  position: absolute;
+  top: 46%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(90px, 17vw, 240px);
+  letter-spacing: 0.04em;
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--accent);
+  white-space: nowrap;
+  z-index: 1;
+  user-select: none;
+}
+
+/* the orange blob with the portrait */
+.hero-blob {
+  position: relative;
+  z-index: 3;
+  margin-top: -30px;
+  width: min(360px, 70vw);
+  aspect-ratio: 3 / 4;
+  border-radius: 999px;
+  background: var(--accent);
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.hero-blob img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.hero-bottom {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 24px;
+  z-index: 4;
+}
+
+.hero-tagline {
+  max-width: 280px;
+  font-size: 15px;
+  color: var(--ink-soft);
+}
+
+.pill-btn {
+  font-family: var(--font-pixel);
+  font-size: 10px;
+  letter-spacing: 1px;
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 20px 36px;
+  transition: 0.15s;
+  display: inline-block;
+}
+
+.pill-btn:hover {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.pill-btn.small {
+  padding: 12px 22px;
+  font-size: 8px;
+  margin-top: 16px;
+}
+
+.press-start {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--font-pixel);
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--accent);
+  animation: blink 1.1s steps(1) infinite;
+  z-index: 5;
+}
+
+/* ============================================================
+   SHARED SECTION STYLES
+   ============================================================ */
+.section {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.level-tag {
+  font-family: var(--font-pixel);
+  font-size: 10px;
+  color: var(--accent);
+  letter-spacing: 3px;
+  display: block;
+  margin-bottom: 14px;
+}
+
+.section-header h2 {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 800;
+  font-size: clamp(36px, 5vw, 60px);
+}
+
+/* pac-dot trail between sections (the vibe, no pac-man) */
+.dot-trail {
+  text-align: center;
+  color: var(--accent);
+  font-size: 20px;
+  letter-spacing: 16px;
+  padding: 8px 0;
+  user-select: none;
+}
+
+/* pixel-art style card */
+.pixel-card {
+  background: #fff;
+  border: 2px solid var(--ink);
+  box-shadow: var(--pixel-shadow);
+  padding: 32px;
+  transition: 0.15s;
+}
+
+.pixel-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0 var(--accent);
+}
+
+.pixel-text {
+  font-family: var(--font-pixel);
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.blink {
+  animation: blink 1.1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* ============================================================
+   EDUCATION
+   ============================================================ */
+.edu-card h3 {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.edu-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.edu-qual {
+  color: var(--ink-soft);
+  margin-top: 4px;
+}
+
+.edu-period {
+  font-family: var(--font-pixel);
+  font-size: 9px;
+  border: 2px solid var(--ink);
+  padding: 8px 12px;
+  white-space: nowrap;
+}
+
+.edu-grade {
+  margin: 24px 0;
+}
+
+.grade-badge {
+  display: inline-block;
+  font-family: var(--font-pixel);
+  font-size: 11px;
+  line-height: 1.9;
+  background: var(--accent);
+  color: #fff;
+  padding: 12px 18px;
+}
+
+.edu-subhead {
+  font-family: var(--font-pixel);
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+  color: var(--ink-soft);
+}
+
+.edu-highlights {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 10px 24px;
+}
+
+.edu-highlights li {
+  padding-left: 20px;
+  position: relative;
+  font-size: 14px;
+}
+
+.edu-highlights li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+/* ============================================================
+   CERTIFICATIONS
+   ============================================================ */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 32px;
+}
+
+.cert-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cert-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cert-index {
+  font-family: var(--font-pixel);
+  font-size: 18px;
+  color: var(--accent);
+}
+
+.cert-issuer {
+  font-family: var(--font-pixel);
+  font-size: 7px;
+  letter-spacing: 1px;
+  color: var(--ink-soft);
+  text-align: right;
+}
+
+.cert-name {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.cert-name a:hover {
+  color: var(--accent);
+}
+
+.skill-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  font-size: 11px;
+  font-weight: 500;
+  border: 1.5px solid var(--outline);
+  border-radius: 999px;
+  padding: 3px 10px;
+  background: var(--bg-soft);
+}
+
+.chip:hover {
+  border-color: var(--accent);
+  color: var(--accent-dark);
+}
+
+/* ============================================================
+   PROJECTS
+   ============================================================ */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 32px;
+}
+
+.project-tagline {
+  font-weight: 600;
+  color: var(--accent-dark);
+  font-size: 14px;
+}
+
+.project-desc {
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.coming-soon {
+  text-align: center;
+  padding: 64px 32px;
+}
+
+.coming-soon .pixel-text {
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.footer {
+  border-top: 2px solid var(--ink);
+  text-align: center;
+  padding: 48px 24px;
+  margin-top: 40px;
+}
+
+.footer .pixel-text {
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+
+.footer-copy {
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.footer-copy a:hover {
+  color: var(--accent);
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 760px) {
+  .hero {
+    padding: 24px 20px 80px;
+  }
+
+  .hero-stat {
+    position: static;
+    border: none;
+    padding: 0;
+    min-width: 0;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 12px;
+    margin-top: 16px;
+  }
+
+  .hero-stat-right {
+    text-align: left;
+  }
+
+  .stat-number {
+    font-size: 28px;
+  }
+
+  .hero-bottom {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    text-align: center;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .nav-links a {
+    font-size: 7px;
+  }
+}

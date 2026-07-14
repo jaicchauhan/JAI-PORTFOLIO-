@@ -1,0 +1,196 @@
+
+export const education = {
+  school: "Raffles Institution",
+  period: "Jan 2019 - Dec 2024",
+  qualification: "Cambridge GCE 'A'-Level Examinations, Singapore",
+  grades: "AAAAAAA — 90/90 Rank Points (7 Distinctions)",
+  highlights: [
+    "Historical & Strategic Affairs Society",
+    "Business Leaders Programme",
+    "Special Olympics Trainer",
+    "EAGLES Award",
+    "SINDA Excellence Award",
+    "Raffles Historical and Strategic Affairs Society",
+    "Raffles Softball — National School Games B Division Champions",
+    "Singapore Schools Sports Council Colours Award",
+    "Raffles Publication Vice Chairperson",
+    "Raffles School Award",
+    "Raffles Merit Award",
+    "Peer Support Leader",
+    "Promethean Leadership Camp",
+  ],
+};
+
+export const certifications = [
+  {
+    name: "ISC2 Certified in Cybersecurity (CC)",
+    issuer: "ISC2",
+    skills: [
+      "Cybersecurity Fundamentals",
+      "Network Security",
+      "Access Control",
+      "Security Operations",
+      "Incident Response",
+      "Risk Management",
+      "Business Continuity & Disaster Recovery",
+    ],
+  },
+  {
+    name: "Full-Stack Development with AI",
+    issuer: "National University of Singapore (NUS)",
+    skills: [
+      "Full-Stack Development",
+      "Web Application Development",
+      "MERN Stack",
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "Django",
+      "Flask",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Python",
+      "SQL",
+      "SQLite",
+      "MongoDB",
+      "REST APIs",
+      "API Integration",
+      "API Testing",
+      "Postman",
+      "CDN",
+      "Cloud Computing",
+      "AWS",
+      "Microsoft Azure",
+      "Cloud Deployment",
+      "Render",
+      "Vercel",
+      "CI/CD",
+      "Docker",
+      "Generative AI",
+      "LLM Applications",
+      "Machine Learning",
+      "Deep Learning (ANN, RNN, LSTM)",
+      "Natural Language Processing (NLP)",
+      "Retrieval-Augmented Generation (RAG)",
+      "AI Chatbot Development",
+      "Prompt Engineering",
+      "AI Integration",
+    ],
+  },
+  {
+    name: "Bootstrap Certification",
+    issuer: "Scrimba",
+    skills: [
+      "Bootstrap 5",
+      "Responsive Web Design",
+      "Mobile-First Development",
+      "CSS Flexbox & Grid",
+      "UI Components",
+      "HTML",
+      "CSS",
+    ],
+  },
+  {
+    name: "Introduction to SQL for BigQuery and Cloud SQL",
+    issuer: "Google Cloud",
+    skills: [
+      "SQL",
+      "Google BigQuery",
+      "Cloud SQL",
+      "Data Querying",
+      "Database Management",
+      "Google Cloud Platform (GCP)",
+    ],
+  },
+  {
+    name: "AWS Certified AI Practitioner (AIF-C01)",
+    issuer: "Amazon Web Services",
+    skills: [
+      "AWS Cloud",
+      "AI & ML Fundamentals",
+      "Amazon Bedrock",
+      "Amazon SageMaker",
+      "Generative AI on AWS",
+      "Prompt Engineering",
+      "Responsible AI",
+      "AI Security & Governance",
+    ],
+  },
+  {
+    name: "Attention Mechanism",
+    issuer: "Google Cloud",
+    skills: [
+      "Attention Mechanisms",
+      "Sequence-to-Sequence Models",
+      "Encoder-Decoder Architecture",
+      "Neural Machine Translation",
+      "Deep Learning",
+    ],
+  },
+  {
+    name: "Transformer Models and BERT",
+    issuer: "Google Cloud",
+    skills: [
+      "Transformer Architecture",
+      "BERT",
+      "Self-Attention",
+      "Natural Language Processing (NLP)",
+      "Text Classification",
+      "Transfer Learning",
+    ],
+  },
+  {
+    name: "Deep Learning for Computer Vision",
+    issuer: "MathWorks",
+    skills: [
+      "Computer Vision",
+      "Convolutional Neural Networks (CNNs)",
+      "Image Classification",
+      "Transfer Learning",
+      "MATLAB",
+      "Deep Learning Toolbox",
+    ],
+  },
+  {
+    name: "Deep Learning for Object Detection",
+    issuer: "MathWorks",
+    skills: [
+      "Object Detection",
+      "YOLO",
+      "R-CNN",
+      "Bounding Box Regression",
+      "Image Processing",
+      "MATLAB",
+    ],
+  },
+  {
+    name: "Advanced Deep Learning Techniques for Computer Vision",
+    issuer: "MathWorks (Coursera)",
+    skills: [
+      "Semantic Segmentation",
+      "Instance Segmentation",
+      "GANs",
+      "Anomaly Detection",
+      "Advanced CNN Architectures",
+      "Model Optimization",
+      "MATLAB",
+    ],
+  },
+];
+
+// ============================================================
+// PROJECTS — add new projects here. Copy this template:
+//
+// {
+//   name: "My Cool Project",
+//   tagline: "One-line description",
+//   description: "Longer description of what it does and why.",
+//   tech: ["React", "Node.js", "MongoDB"],
+//   link: "https://github.com/you/repo",   // optional
+//   demo: "https://myproject.vercel.app",  // optional
+// },
+// ============================================================
+export const projects = [
+  // Add your projects above this line ^
+];
