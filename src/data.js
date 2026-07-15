@@ -172,12 +172,11 @@ export const certifications = [
   {
     name: "Advanced Deep Learning Techniques for Computer Vision",
     issuer: "MathWorks (Coursera)",
-    link: "https://www.coursera.org/learn/advanced-deep-learning-techniques-computer-vision/home/welcome",
     skills: [
       "Semantic Segmentation",
       "Instance Segmentation",
       "GANs",
-      "Anomaly Detection",
+      "Anomaly Detection",ß
       "Advanced CNN Architectures",
       "Model Optimization",
       "MATLAB",
