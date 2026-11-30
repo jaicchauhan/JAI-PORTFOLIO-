@@ -176,7 +176,7 @@ export const certifications = [
       "Semantic Segmentation",
       "Instance Segmentation",
       "GANs",
-      "Anomaly Detection",ß
+      "Anomaly Detection",
       "Advanced CNN Architectures",
       "Model Optimization",
       "MATLAB",
@@ -318,5 +318,78 @@ export const projects = [
       },
     ],
   },
+  {
+    name: "BlindSense",
+    tagline: "Computer-vision headband for the visually impaired",
+    description:
+      "A robotics startup I founded: a wearable headband that uses computer vision to detect obstacles and guides the wearer with directional haptic feedback. Won a $1,000 competition prize.",
+    tech: ["Computer Vision", "Robotics", "Embedded AI", "Haptic Feedback", "Hardware"],
+    demo: "https://blind-sense.vercel.app",
+  },
+  {
+    name: "Artemose",
+    tagline: "Agentic AI workflows for SMEs",
+    description:
+      "My company, Artemose Pte Ltd, builds agentic AI workflows that automate operations for small and medium businesses. Serving several clients, raising VC funding, and expanding to San Francisco and then Vietnam.",
+    tech: ["Agentic AI", "LLM Applications", "Workflow Automation", "AI Integration"],
+  },
   // Add your next project above this line ^
+];
+
+// ============================================================
+// EXPERIENCE — internships, ventures and work
+// ============================================================
+export const experience = [
+  {
+    role: "Founder",
+    org: "Artemose Pte Ltd",
+    period: "Present",
+    points: [
+      "Building agentic AI workflows for SMEs, with several clients",
+      "Raising VC funding",
+      "Expanding to San Francisco, then Vietnam",
+    ],
+  },
+  {
+    role: "3rd Sergeant, Republic of Singapore Navy",
+    org: "National Service",
+    period: "Jan 2025 – Nov 2026",
+    points: [
+      "Started as a 42 SAR reconnaissance recruit, then Specialist Cadet School (Infantry) and Military Police training",
+      "3rd Sergeant in the Navy's 9th Flotilla, leading a platoon of 42 on sea security missions",
+      "The only sergeant selected to lead Rangers and special forces troops on an overseas deployment, and the youngest on the boat",
+      "Trained my men on weapon systems and naval skills",
+      "Master Trainer award",
+    ],
+  },
+  {
+    role: "Founder",
+    org: "BlindSense (robotics startup)",
+    period: "Startup",
+    points: [
+      "Built a computer-vision headband for the visually impaired with directional haptic feedback",
+      "Won a $1,000 competition prize",
+    ],
+    link: "https://blind-sense.vercel.app",
+  },
+  {
+    role: "Partnerships & Operations Intern",
+    org: "Reactor School",
+    period: "Internship",
+    points: [
+      "Built partnerships with universities, schools and investors",
+      "Designed policy sandbox scenarios and led discussion with senior ASEAN officials at the MRANTI x Datasphere ASEAN AI Summit",
+      "Led partnerships for the 2026 Singapore–India Hackathon (120 participants, with SMU IIE), bringing in both countries' education ministers",
+    ],
+  },
+  {
+    role: "Private Tutor",
+    org: "Math & Science",
+    period: "~3 years",
+    points: [
+      "Taught 4 students for PSLE and O-Levels",
+      "Wrote custom notes for each student",
+      "Took one student, Xavier, from failing to top of his class",
+    ],
+  },
 ];

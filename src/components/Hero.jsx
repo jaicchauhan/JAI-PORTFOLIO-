@@ -8,6 +8,7 @@ export default function Hero() {
           <a href="#education">EDUCATION</a>
           <a href="#certifications">CERTIFICATIONS</a>
           <a href="#projects">PROJECTS</a>
+          <a href="#experience">EXPERIENCE</a>
         </div>
       </nav>
 

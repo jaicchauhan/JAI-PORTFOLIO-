@@ -50,6 +50,16 @@ export default function Projects() {
             ) : (
               <article className="pixel-card project-card" key={p.name}>
                 {card}
+                {p.demo && (
+                  <a
+                    className="pill-btn small"
+                    href={p.demo}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    VISIT SITE
+                  </a>
+                )}
                 {p.link && (
                   <a
                     className="pill-btn small"

@@ -5,6 +5,7 @@ import Education from "./components/Education.jsx";
 import Certifications from "./components/Certifications.jsx";
 import Projects from "./components/Projects.jsx";
 import ProjectDetail from "./components/ProjectDetail.jsx";
+import Experience from "./components/Experience.jsx";
 import Footer from "./components/Footer.jsx";
 
 function ScrollToTop() {
@@ -31,6 +32,10 @@ function Home() {
         • • • • • • • • • •
       </div>
       <Projects />
+      <div className="dot-trail" aria-hidden="true">
+        • • • • • • • • • •
+      </div>
+      <Experience />
       <Footer />
     </>
   );

@@ -595,6 +595,17 @@ a {
 }
 
 /* ============================================================
+   EXPERIENCE
+   ============================================================ */
+.exp-points {
+  grid-template-columns: 1fr;
+}
+
+.pixel-card .pill-btn.small {
+  align-self: flex-start;
+}
+
+/* ============================================================
    FOOTER
    ============================================================ */
 .footer {
@@ -659,4 +670,10 @@ a {
   .nav-links a {
     font-size: 7px;
   }
+}
+/* spacing for project cards that don't link to a detail page */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
 }
