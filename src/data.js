@@ -389,7 +389,6 @@ export const experience = [
     points: [
       "Taught 4 students for PSLE and O-Levels",
       "Wrote custom notes for each student",
-      "Took one student, Xavier, from failing to top of his class",
     ],
   },
 ];
